@@ -1,11 +1,11 @@
 {
-  firstname : "Jean Piere",
-  lastname : "Montalban Peña",
-  totalprice : 111,
-  depositpaid : true,
-  bookingdates : {
-    checkin : '#ignore',
-    checkout : '#ignore'
+  "firstname": "Jean Piere",
+  "lastname": "Montalban Peña",
+  "totalprice": 111,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "#ignore",
+    "checkout": "#ignore"
   },
-  additionalneeds : 'Breakfast'
+  "additionalneeds": "Breakfast"
 }
